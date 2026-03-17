@@ -1,0 +1,50 @@
+RAHUL SHARMA
+Data Scientist
+Email: rahul.sharma@email.com | Phone: +91-87654-32109 | Location: Hyderabad, India
+
+PROFESSIONAL SUMMARY
+Data Scientist with 4 years of experience in statistical modeling, machine learning, and data analytics. Specialized in NLP, predictive modeling, and building data-driven solutions for retail and e-commerce domains. Strong communicator with experience presenting insights to C-level stakeholders.
+
+TECHNICAL SKILLS
+Programming: Python, R, SQL, Scala
+ML/AI: Scikit-learn, TensorFlow, XGBoost, NLTK, SpaCy, Hugging Face Transformers
+Data: Pandas, NumPy, Apache Spark, Airflow, dbt
+Visualization: Matplotlib, Seaborn, Plotly, Tableau, Power BI
+Cloud: Azure (Azure ML, Databricks), AWS (S3, Redshift)
+Databases: MySQL, PostgreSQL, Snowflake
+
+WORK EXPERIENCE
+
+Data Scientist | Flipkart | Mar 2022 - Present (3 years)
+- Built NLP-based product categorization model using BERT, improving accuracy from 78% to 94%
+- Developed customer churn prediction model using XGBoost, saving estimated Rs 2Cr annually
+- Created automated A/B testing framework reducing experiment analysis time by 70%
+- Built and maintained data dashboards using Tableau for business stakeholders
+- Collaborated with engineering team to deploy ML models via REST APIs
+
+Junior Data Scientist | Analytics Vidhya (Consulting) | Jun 2020 - Feb 2022 (1.5 years)
+- Performed exploratory data analysis on retail datasets with 50M+ records
+- Built recommendation engine using collaborative filtering (ALS algorithm)
+- Developed sentiment analysis pipeline for customer reviews using NLTK and SpaCy
+- Authored 5 technical blog posts on ML best practices with 50K+ total views
+
+EDUCATION
+M.Tech in Data Science | Indian Institute of Science (IISc), Bangalore | 2020
+CGPA: 8.9/10
+
+B.Sc in Mathematics | University of Delhi | 2018
+CGPA: 8.2/10
+
+CERTIFICATIONS
+- Microsoft Certified: Azure Data Scientist Associate (2023)
+- TensorFlow Developer Certificate (2021)
+
+PROJECTS
+1. Multilingual Sentiment Analyzer: Built sentiment analysis tool supporting 5 Indian languages using multilingual BERT. Technologies: Python, Hugging Face, FastAPI.
+2. Retail Demand Forecasting: Time-series forecasting for 10K+ SKUs using Prophet and LSTM. Technologies: Python, Prophet, TensorFlow, Airflow.
+
+SOFT SKILLS
+Data Storytelling, Stakeholder Communication, Problem Solving, Team Collaboration
+
+LANGUAGES
+English (Fluent), Hindi (Native), Telugu (Native)

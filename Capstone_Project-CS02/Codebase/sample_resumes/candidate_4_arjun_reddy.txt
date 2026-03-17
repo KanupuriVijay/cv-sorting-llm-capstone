@@ -1,0 +1,62 @@
+ARJUN REDDY
+ML Engineer / Backend Developer
+Email: arjun.reddy@email.com | Phone: +91-65432-10987 | Location: Chennai, India
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 5 years of experience building production ML systems, NLP pipelines, and scalable backend services. Deep expertise in Python, deep learning frameworks, and MLOps. Led multiple end-to-end ML projects from research to deployment serving millions of users.
+
+TECHNICAL SKILLS
+Programming: Python, C++, Java, Bash, SQL
+ML/AI: PyTorch, TensorFlow, JAX, Hugging Face, LangChain, OpenAI API, Scikit-learn
+MLOps: MLflow, Kubeflow, DVC, Weights & Biases, BentoML
+Backend: FastAPI, Flask, gRPC, Celery, RabbitMQ
+Cloud: AWS (SageMaker, ECS, Lambda, Step Functions), GCP (Vertex AI, Cloud Run)
+Data: Apache Kafka, Spark, Airflow, PostgreSQL, Redis, Pinecone (Vector DB)
+Tools: Docker, Kubernetes, Git, Terraform, GitHub Actions
+
+WORK EXPERIENCE
+
+Senior ML Engineer | Amazon (AWS) | Apr 2022 - Present (3 years)
+- Designed and deployed LLM-based customer support chatbot using RAG architecture, reducing ticket resolution time by 40%
+- Built real-time fraud detection system using ensemble models (XGBoost + Neural Net) processing 100K transactions/minute
+- Implemented MLOps pipeline using MLflow and Kubeflow for model versioning, training, and deployment
+- Optimized inference latency by 65% through model quantization and TensorRT integration
+- Led team of 4 ML engineers, conducted design reviews and knowledge sharing sessions
+
+ML Engineer | Samsung R&D | Jul 2020 - Mar 2022 (2 years)
+- Built on-device NLP models for Samsung keyboard's smart compose feature
+- Developed image classification pipeline for manufacturing defect detection (99.2% accuracy)
+- Implemented federated learning framework for privacy-preserving model training
+- Published internal research paper on efficient transformer architectures
+
+Software Developer | Wipro | Jun 2019 - Jun 2020 (1 year)
+- Developed backend APIs using Java Spring Boot for banking applications
+- Built automated data migration scripts using Python and SQL
+- Implemented message queue system using RabbitMQ for async processing
+
+EDUCATION
+M.Tech in Artificial Intelligence | Indian Institute of Technology (IIT), Madras | 2019
+CGPA: 9.1/10 | Thesis: "Efficient Attention Mechanisms for Long Document Understanding"
+
+B.Tech in Computer Science | NIT Warangal | 2017
+CGPA: 8.5/10
+
+CERTIFICATIONS
+- AWS Certified Machine Learning - Specialty (2023)
+- Google Cloud Professional ML Engineer (2022)
+- Deep Learning Specialization - Coursera (2020)
+- Certified Kubernetes Application Developer (CKAD) (2023)
+
+PUBLICATIONS
+- "Efficient Attention for Long Documents" - ACL Workshop 2020 (co-author)
+- "Federated Learning for Mobile NLP" - Samsung Internal Journal 2021
+
+PROJECTS
+1. Open-Source RAG Framework: Built an open-source Retrieval-Augmented Generation framework using LangChain and Pinecone. 500+ GitHub stars. Technologies: Python, LangChain, Pinecone, FastAPI.
+2. Production ML Template: Created a production-ready ML project template with MLOps best practices. Technologies: Python, MLflow, Docker, Kubernetes.
+
+SOFT SKILLS
+Technical Leadership, Research Mindset, System Design, Mentoring, Documentation
+
+LANGUAGES
+English (Fluent), Hindi (Fluent), Telugu (Native), Tamil (Conversational)

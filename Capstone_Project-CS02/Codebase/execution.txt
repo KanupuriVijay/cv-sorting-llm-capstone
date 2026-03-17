@@ -1,0 +1,109 @@
+================================================================================
+CV Sorting using LLMs - Execution Instructions
+Capstone Project CS[02]
+================================================================================
+
+PREREQUISITES:
+    - Python 3.8 or higher
+    - pip (Python package installer)
+    - TWO free API keys:
+        1. Google Gemini: https://aistudio.google.com/apikey (Sign up -> Get API Key)
+        2. Groq: https://console.groq.com/keys (Sign up -> API Keys -> Create)
+
+STEP 1: Install Dependencies
+    pip install -r requirements.txt
+
+    OR install individually:
+    pip install google-genai groq PyPDF2 python-docx scikit-learn matplotlib fpdf2
+
+STEP 2: Prepare Input Data
+    - Place resume files (PDF/DOCX/TXT) in a directory (e.g., ./resumes/)
+    - Place job description file (PDF/DOCX/TXT) in the same or another directory
+    - OR provide job description as text directly in the command
+
+STEP 3: Run the Program
+
+    Option A - API keys as arguments:
+    python main.py --resumes ./resumes/ --job ./job_description.txt \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY
+
+    Option B - API keys as environment variables:
+    export GEMINI_API_KEY=YOUR_GEMINI_KEY
+    export GROQ_API_KEY=YOUR_GROQ_KEY
+    python main.py --resumes ./resumes/ --job ./job_description.txt
+
+    Option C - Individual resume files:
+    python main.py --resumes resume1.pdf resume2.pdf resume3.pdf \
+                   --job ./job_description.txt \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY
+
+    Option D - Job description as text:
+    python main.py --resumes ./resumes/ \
+                   --job "Senior Python Developer with 5+ years experience in Django, PostgreSQL, and AWS" \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY
+
+    Option E - With export options:
+    python main.py --resumes ./resumes/ --job ./job_description.txt \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY \
+                   --export both --output ./results
+
+    Option F - Quick mode (no detailed breakdown, no comparative analysis):
+    python main.py --resumes ./resumes/ --job ./job_description.txt \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY \
+                   --no-details --no-comparative
+
+STEP 4: View Results
+    - Terminal: Results are displayed automatically after pipeline completes
+    - JSON: Check cv_sorting_results.json for machine-readable output
+    - CSV: Check cv_sorting_results.csv for spreadsheet-compatible output
+    - Charts: Check output/ directory for visualization charts (bar + radar)
+
+SAMPLE EXECUTION (with test data included):
+    python main.py --resumes ./sample_resumes/ --job ./sample_job_description.txt \
+                   --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY --export both
+
+COMMAND-LINE ARGUMENTS REFERENCE:
+    --resumes     (required)  Path(s) to resume files or directory
+    --job         (required)  Path to job description file or quoted text
+    --gemini-key  (optional)  Google Gemini API key (or set GEMINI_API_KEY env var)
+    --groq-key    (optional)  Groq API key (or set GROQ_API_KEY env var)
+    --api-key     (optional)  Alias for --groq-key (backward compatibility)
+    --export      (optional)  Export format: json, csv, both (default: json)
+    --output      (optional)  Output file path (auto-generated if not set)
+    --no-details  (optional)  Skip detailed per-candidate breakdown
+    --no-comparative (optional) Skip LLM comparative ranking analysis
+
+LLM ARCHITECTURE & JUSTIFICATION:
+    This project uses TWO distinct LLMs from DIFFERENT PROVIDERS:
+
+    LLM 1: Gemini 2.5 Flash (Google DeepMind) → PARSING & EXTRACTION
+      - Architecture: Mixture-of-Experts (MoE) Transformer with native JSON mode
+      - Provider: Google AI API
+      - Why: ExtractBench (KDD 2026) ranks it #1 for document→JSON extraction
+        with 71% JSON validity rate. Native JSON response mode guarantees valid
+        JSON output at the API level (response_mime_type="application/json").
+        MoE architecture activates specialized expert sub-networks for different
+        extraction tasks. 1M token context window handles even 10+ page resumes.
+      - API Key: Google AI API key (free tier, generous quota)
+
+    LLM 2: Llama 3.3 70B (Meta) → MATCHING & RANKING
+      - Architecture: Dense Transformer with Grouped Query Attention (GQA)
+      - Provider: Groq API (LPU inference)
+      - Why: 70B parameters provide deep multi-criteria reasoning about
+        candidate fit across 6 weighted scoring dimensions. GQA enables
+        fast inference (~0.8s/call) via Groq's LPU hardware. Meta's RLHF
+        training excels at analytical/comparative evaluation tasks.
+        Different provider (Meta/Groq vs Google) ensures independent evaluation.
+      - API Key: Groq API key (free tier: 30 req/min)
+
+NOTES:
+    - TWO API keys needed (one per provider: Google + Groq)
+    - Both free tiers are sufficient for all operations
+    - Supported resume formats: PDF, DOCX, DOC, TXT
+    - Supported job description formats: PDF, DOCX, TXT
+    - Maximum resumes per run: 100
+    - For Kaggle/Colab execution, upload all .py files and run:
+      !pip install google-genai groq PyPDF2 python-docx scikit-learn matplotlib fpdf2
+      !python main.py --resumes ./resumes/ --job ./jd.txt \
+                      --gemini-key YOUR_GEMINI_KEY --groq-key YOUR_GROQ_KEY
+================================================================================

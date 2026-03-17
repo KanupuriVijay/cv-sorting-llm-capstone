@@ -1,0 +1,42 @@
+# ============================================================================
+# Requirements for CV Sorting using LLMs (Capstone Project CS[02])
+# ============================================================================
+# Install all dependencies: pip install -r requirements.txt
+# ============================================================================
+
+# --- LLM 1: Google Gemini 2.5 Flash (Parsing & Extraction) ---
+# Google GenAI SDK: Modern client for Google Gemini models
+# Used for: Resume parsing and Job Description extraction
+# Why Gemini 2.5 Flash: #1 for document→JSON extraction (ExtractBench KDD 2026)
+# Native JSON mode via response_mime_type="application/json"
+google-genai>=1.0.0
+
+# --- LLM 2: Llama 3.3 70B via Groq (Matching & Ranking) ---
+# Groq Python SDK: Access Meta's Llama 3.3 70B via Groq's LPU inference
+# Used for: Candidate-job matching, scoring, and comparative ranking
+# Why Llama 3.3 70B: 70B params for deep multi-criteria reasoning via Groq's fast LPU
+groq>=0.9.0
+
+# --- Document Parsing Libraries ---
+# PyPDF2: Extract text from PDF resume files
+# Used for: Reading .pdf resume and job description files
+PyPDF2>=3.0.0
+
+# python-docx: Extract text from DOCX (Microsoft Word) files
+# Used for: Reading .docx resume and job description files
+python-docx>=1.1.0
+
+# --- NLP & Similarity Scoring ---
+# scikit-learn: TF-IDF vectorization and cosine similarity
+# Used for: Embedding-based baseline similarity scoring between resumes and JDs
+scikit-learn>=1.3.0
+
+# --- Visualization ---
+# matplotlib: Chart generation for candidate comparison
+# Used for: Bar charts (overall ranking) and radar charts (per-candidate dimensions)
+matplotlib>=3.7.0
+
+# --- Report Generation ---
+# fpdf2: Lightweight PDF generation (no external dependencies)
+# Used for: Generating the 3-page project report in Report/ directory
+fpdf2>=2.7.0

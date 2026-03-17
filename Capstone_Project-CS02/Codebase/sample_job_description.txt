@@ -1,0 +1,45 @@
+JOB TITLE: Senior Machine Learning Engineer
+
+COMPANY: Walmart Global Tech India
+DEPARTMENT: AI/ML Platform Team
+LOCATION: Bangalore, India (Hybrid)
+JOB TYPE: Full-time
+
+ABOUT THE ROLE:
+We are seeking a Senior Machine Learning Engineer to join our AI/ML Platform team at Walmart Global Tech India. The ideal candidate will design, build, and deploy production-grade ML systems that power intelligent features across Walmart's e-commerce and supply chain operations. You will work with cutting-edge technologies including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and real-time ML inference systems.
+
+REQUIRED QUALIFICATIONS:
+- 4+ years of professional experience in machine learning engineering or related role
+- Strong proficiency in Python and at least one ML framework (PyTorch, TensorFlow, or JAX)
+- Hands-on experience building and deploying ML models in production environments
+- Experience with cloud platforms (AWS or GCP) and containerization (Docker, Kubernetes)
+- Strong understanding of NLP, deep learning, and modern ML architectures (Transformers, LLMs)
+- Experience with MLOps practices (CI/CD for ML, model monitoring, experiment tracking)
+- Proficiency in SQL and experience with large-scale data processing (Spark, Kafka)
+- Bachelor's or Master's degree in Computer Science, AI/ML, or related technical field
+
+PREFERRED QUALIFICATIONS:
+- Experience with LLM applications (RAG, fine-tuning, prompt engineering, LangChain)
+- Experience with vector databases (Pinecone, Weaviate, Milvus)
+- Published research papers or open-source contributions in ML/AI
+- AWS or GCP ML certifications (e.g., AWS ML Specialty, GCP ML Engineer)
+- Experience in retail/e-commerce domain
+- Experience leading technical teams or mentoring engineers
+
+RESPONSIBILITIES:
+- Design and implement end-to-end ML pipelines from data preprocessing to model deployment
+- Build and optimize LLM-based applications including chatbots, search, and recommendations
+- Develop scalable real-time inference systems serving millions of requests
+- Implement MLOps best practices for model versioning, monitoring, and automated retraining
+- Collaborate with product managers, data scientists, and software engineers
+- Conduct code reviews, design reviews, and knowledge sharing sessions
+- Stay current with latest ML research and evaluate new technologies for adoption
+
+REQUIRED CERTIFICATIONS:
+- None mandatory, but AWS/GCP ML certifications strongly preferred
+
+SOFT SKILLS REQUIRED:
+- Technical leadership and mentoring ability
+- Strong communication skills for cross-functional collaboration
+- Problem-solving mindset with ability to work in ambiguous situations
+- Ownership mentality and drive to deliver high-quality solutions

@@ -1,0 +1,47 @@
+PRIYA PATEL
+Full Stack Developer
+Email: priya.patel@email.com | Phone: +91-76543-21098 | Location: Mumbai, India
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 3 years of experience in web application development using modern JavaScript frameworks and Python backend services. Enthusiastic about clean code, test-driven development, and continuous learning. Recently started exploring machine learning and AI applications.
+
+TECHNICAL SKILLS
+Frontend: React, Next.js, TypeScript, HTML5, CSS3, Tailwind CSS
+Backend: Node.js, Express, Python, Django
+Databases: MongoDB, PostgreSQL, Firebase
+Cloud: AWS (EC2, S3, Lambda), Vercel, Netlify
+Tools: Git, Docker, VS Code, Postman, Figma
+Testing: Jest, Cypress, Pytest
+
+WORK EXPERIENCE
+
+Full Stack Developer | Zoho Corporation | Aug 2022 - Present (2.5 years)
+- Developed and maintained 3 customer-facing web applications using React and Node.js
+- Built REST APIs using Express.js and Django, serving 5K+ daily active users
+- Implemented responsive UI designs from Figma mockups using Tailwind CSS
+- Wrote unit tests achieving 85% code coverage using Jest and Pytest
+- Participated in daily standups and sprint planning ceremonies
+
+Junior Developer | Tech Mahindra | Jan 2021 - Jul 2022 (1.5 years)
+- Built internal tools using React and Node.js for HR department
+- Maintained and debugged legacy PHP applications
+- Created database schemas and wrote complex SQL queries
+- Assisted in migrating monolithic application to microservices architecture
+
+EDUCATION
+B.E. in Information Technology | University of Mumbai | 2020
+CGPA: 7.8/10
+
+CERTIFICATIONS
+- Meta Frontend Developer Professional Certificate (2023)
+- AWS Cloud Practitioner (2022)
+
+PROJECTS
+1. E-commerce Platform: Built a full-featured e-commerce platform with payment integration. Technologies: React, Node.js, MongoDB, Stripe API.
+2. Task Management App: Real-time collaborative task manager. Technologies: Next.js, Socket.io, PostgreSQL.
+
+SOFT SKILLS
+Quick Learner, Team Player, Attention to Detail, Time Management
+
+LANGUAGES
+English (Fluent), Hindi (Native), Gujarati (Native)

@@ -1,0 +1,45 @@
+SNEHA JOSHI
+Data Analyst
+Email: sneha.joshi@email.com | Phone: +91-54321-09876 | Location: Pune, India
+
+PROFESSIONAL SUMMARY
+Detail-oriented Data Analyst with 2 years of experience in data visualization, reporting, and basic statistical analysis. Proficient in SQL, Excel, and Tableau. Currently learning Python and machine learning fundamentals. Looking to transition into more technical data science roles.
+
+TECHNICAL SKILLS
+Analytics: Excel (Advanced), Google Sheets, SQL
+Visualization: Tableau, Power BI, Google Data Studio
+Programming: Python (Basic), R (Basic)
+Databases: MySQL, Google BigQuery
+Tools: JIRA, Confluence, Google Analytics, Mixpanel
+
+WORK EXPERIENCE
+
+Data Analyst | Accenture | Jul 2023 - Present (1.5 years)
+- Created weekly and monthly business dashboards using Tableau for 5 business units
+- Wrote complex SQL queries to extract and transform data from MySQL databases
+- Performed ad-hoc analysis on customer behavior data to support marketing campaigns
+- Automated 3 manual Excel reporting processes using VBA macros, saving 10 hours/week
+- Collaborated with product team to define KPIs and tracking requirements
+
+Business Analyst Intern | Deloitte | Jan 2023 - Jun 2023 (6 months)
+- Assisted senior analysts with data collection and cleaning using Excel
+- Created presentation slides summarizing market research findings
+- Participated in client meetings and documented requirements
+
+EDUCATION
+B.Com with Data Analytics | Symbiosis International University, Pune | 2022
+CGPA: 7.5/10
+
+CERTIFICATIONS
+- Google Data Analytics Professional Certificate (2023)
+- Tableau Desktop Specialist (2023)
+
+PROJECTS
+1. Sales Dashboard: Interactive Tableau dashboard tracking sales KPIs across regions. Technologies: Tableau, SQL, Excel.
+2. Customer Segmentation: Basic customer segmentation using K-means clustering in Python. Technologies: Python, Scikit-learn, Pandas (self-learning project).
+
+SOFT SKILLS
+Attention to Detail, Communication, Time Management, Adaptability
+
+LANGUAGES
+English (Fluent), Hindi (Native), Marathi (Native)

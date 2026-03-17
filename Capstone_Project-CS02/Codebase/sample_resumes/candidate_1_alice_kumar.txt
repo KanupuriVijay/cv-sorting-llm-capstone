@@ -1,0 +1,52 @@
+ALICE KUMAR
+Senior Software Engineer
+Email: alice.kumar@email.com | Phone: +91-98765-43210 | Location: Bangalore, India
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 6+ years specializing in Python, machine learning, and cloud-native application development. Proven track record of designing scalable microservices and leading cross-functional teams in fast-paced agile environments. Passionate about leveraging AI/ML to solve complex business problems.
+
+TECHNICAL SKILLS
+Programming: Python, Java, JavaScript, SQL, Go
+Frameworks: Django, Flask, FastAPI, Spring Boot, React
+ML/AI: TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, LLMs (Langchain, LlamaIndex)
+Cloud: AWS (EC2, S3, Lambda, SageMaker), GCP (BigQuery, Vertex AI), Docker, Kubernetes
+Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+Tools: Git, Jenkins, Terraform, Grafana, JIRA
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Walmart Global Tech | Jan 2022 - Present (3 years)
+- Led a team of 5 engineers to build a real-time product recommendation engine using Python and TensorFlow, increasing click-through rate by 18%
+- Designed and deployed microservices architecture on AWS using Docker and Kubernetes, handling 50K requests/second
+- Implemented CI/CD pipelines using Jenkins and Terraform, reducing deployment time by 60%
+- Mentored 3 junior developers and conducted code reviews for the team
+- Spearheaded adoption of LLM-based search using LangChain and vector databases
+
+Software Engineer | Infosys | Jul 2019 - Dec 2021 (2.5 years)
+- Developed RESTful APIs using Django and Flask serving 10M+ daily users
+- Built data pipeline using Apache Spark and Airflow processing 500GB daily data
+- Implemented machine learning model for fraud detection achieving 95% accuracy
+- Collaborated with product team to define technical requirements and architecture
+
+Software Engineer Intern | TCS | Jan 2019 - Jun 2019 (6 months)
+- Built automated testing framework using Selenium and Python
+- Developed internal dashboard using React and Node.js
+
+EDUCATION
+B.Tech in Computer Science and Engineering | Indian Institute of Technology (IIT), Kharagpur | 2019
+CGPA: 8.7/10
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate (2023)
+- Google Cloud Professional Machine Learning Engineer (2022)
+- Deep Learning Specialization - Coursera (Andrew Ng) (2021)
+
+PROJECTS
+1. AI-Powered Resume Analyzer: Built a tool using GPT-4 and LangChain to analyze and score resumes against job descriptions. Technologies: Python, LangChain, Streamlit, OpenAI API.
+2. Real-time Stock Price Predictor: LSTM-based model for stock price prediction with 89% directional accuracy. Technologies: Python, TensorFlow, Kafka, Redis.
+
+SOFT SKILLS
+Team Leadership, Agile/Scrum, Cross-functional Collaboration, Technical Mentoring, Public Speaking
+
+LANGUAGES
+English (Fluent), Hindi (Native), Kannada (Conversational)

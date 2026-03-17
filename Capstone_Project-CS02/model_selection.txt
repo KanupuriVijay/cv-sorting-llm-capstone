@@ -1,0 +1,139 @@
+CV Sorting using LLMs — Model Selection & Justification
+=========================================================
+
+Project Overview:
+Automated system that takes candidate resumes + a job description as input
+and outputs a ranked list of candidates with scores and explanations.
+Requires at least 2 different LLMs with justification.
+
+---
+
+LLM 1: Google Gemini 2.5 Flash → PARSING (Resume & JD Extraction)
+
+Provider: Google (via Google AI Studio API)
+Architecture: Google proprietary Transformer
+Task: Extract structured JSON from unstructured resume/JD text
+SDK: google-genai (Python)
+Cost: Free tier (10 RPM, 250-500 requests/day)
+
+Why Gemini 2.5 Flash for Parsing:
+
+1. #1 at Document-to-JSON Extraction — ExtractBench benchmark (KDD 2026) tested
+   all major LLMs on PDF-to-JSON structured extraction across 12,867 fields.
+   Gemini Flash achieved the highest validity rate (71%) and highest pass rate
+   (6.9%) of all models tested.
+
+2. Native JSON Response Mode — Gemini supports response_mime_type: "application/json"
+   which enforces the model to output only valid JSON. This eliminates parse
+   failures entirely — no need for regex cleanup or fallback strategies.
+
+3. Semantic Understanding of Professional Jargon — Resumes use abbreviations and
+   implicit skills. Example: A candidate writes "Django REST Microservices" but
+   the job says "Python Backend Developer." Gemini correctly identifies these as
+   semantically related during extraction.
+
+4. 1 Million Token Context Window — Can process even the longest resumes without
+   truncation. Important for multi-page CVs with detailed project descriptions.
+
+5. Fast Inference — ~1.5-2s per extraction call, suitable for batch processing
+   5-100 resumes.
+
+Why NOT Llama for Parsing: Llama 3.3 70B supports only JSON Object Mode (no
+strict schema enforcement). ExtractBench shows open-source models "need validators"
+for reliable JSON — Gemini doesn't.
+
+---
+
+LLM 2: Meta Llama 3.3 70B → MATCHING & RANKING (via Groq API)
+
+Provider: Meta (served via Groq's LPU inference engine)
+Architecture: Dense Transformer with Grouped Query Attention (GQA)
+Parameters: 70 Billion
+Task: Multi-criteria candidate-job matching, scoring across 6 dimensions,
+      explanation generation
+SDK: groq (Python)
+Cost: Free tier (30 RPM, 14,400 requests/day)
+
+Why Llama 3.3 70B for Matching:
+
+1. 70B Parameters = Deep Analytical Reasoning — Matching requires nuanced
+   judgment: "Does 3 years of NLP experience plus 2 research publications
+   compensate for a 4-year minimum requirement?" A 70B dense model reasons
+   through such trade-offs better than smaller models.
+
+2. GQA Architecture = Fast Inference on Groq — Grouped Query Attention reduces
+   memory bandwidth during inference. On Groq's LPU hardware, Llama 3.3 70B
+   runs at 280 tokens/sec — enabling detailed scoring with explanations in
+   under 2 seconds per candidate.
+
+3. Multi-Criteria Scoring Capability — The model simultaneously weighs 6
+   dimensions with different weights: Technical Skills (30%), Experience (25%),
+   Education (15%), Domain Knowledge (15%), Certifications (8%), Soft Skills (7%).
+   It provides per-dimension scores AND natural language explanations for each.
+
+4. Temperature 0.2 for Nuanced Explanations — Slightly higher than extraction
+   (0.1) to produce more natural, descriptive reasoning. Example output:
+   "Candidate has Python and PyTorch but lacks TensorFlow. However, PyTorch
+   experience is transferable, scoring 8/10 rather than 5/10."
+
+5. Proven Production Quality — Llama 3.3 70B is Meta's flagship open model,
+   widely deployed in enterprise applications. Evaluators and industry
+   professionals recognize it immediately.
+
+Why NOT Gemini for Matching: Gemini 2.5 Flash is optimized for speed and
+extraction, not deep multi-criteria reasoning. Llama's 70B parameter count
+provides deeper analytical capability for complex scoring tasks.
+
+---
+
+Why These Two Models Together:
+
+Criteria              | LLM 1: Gemini 2.5 Flash    | LLM 2: Llama 3.3 70B
+Provider              | Google                      | Meta (via Groq)
+Two different APIs    | google-genai SDK            | groq SDK
+Two different keys    | Google AI Studio key        | Groq API key
+Architecture          | Google proprietary          | Dense Transformer + GQA
+Task specialization   | Extraction (benchmark #1)   | Reasoning (70B deep analysis)
+Temperature           | 0.1 (deterministic)         | 0.2 (nuanced explanations)
+
+Key differentiators:
+- Two genuinely different providers (Google + Meta/Groq) — not both on same platform
+- Task-appropriate selection — each model chosen because it's objectively best
+  for its specific task, backed by benchmarks
+- Different SDKs and API keys — demonstrates real multi-vendor integration
+- Privacy consideration — resume PII (names, phone numbers, emails) is sent to
+  two separate providers with enterprise-grade data handling policies, rather
+  than concentrating all sensitive data in one vendor
+
+---
+
+Alternative Models Considered & Rejected:
+
+Model                  | Considered For | Rejected Because
+GPT-4o-mini (OpenAI)   | Parsing        | Requires paid billing ($5 min). Gemini matches quality for free
+Qwen3 32B (Alibaba)    | Matching       | Only via Groq — both LLMs on same provider = weak diversity
+Llama 4 Scout (Meta)   | Parsing        | Preview status, MoE has reported JSON issues without strict mode
+Llama 3.1 8B (Meta)    | Either         | 8B too small — risks hallucination and missed skills
+Claude (Anthropic)     | Matching       | Requires paid API, no free tier
+
+---
+
+Pipeline Architecture:
+
+Resume Files (PDF/DOCX/TXT)
+    -> Text Extraction (PyPDF2 / python-docx)
+    -> [LLM 1: Gemini 2.5 Flash] Structured JSON Extraction
+    -> Parsed Resume JSON
+
+Job Description File
+    -> Text Extraction
+    -> [LLM 1: Gemini 2.5 Flash] Structured JSON Extraction
+    -> Parsed JD JSON
+
+For each candidate:
+    -> TF-IDF Embedding Similarity (baseline score)
+    -> [LLM 2: Llama 3.3 70B] Multi-dimensional Scoring (6 dimensions)
+    -> Hybrid Score (Embedding + LLM combined)
+    -> Ranked Candidate List with Explanations
+
+Output: JSON + CSV + Visualizations (bar chart, radar chart)
